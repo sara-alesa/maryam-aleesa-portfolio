@@ -102,31 +102,50 @@ function App() {
       <main id="top">
         <section className="hero">
           <div className="hero-bg" aria-hidden="true" />
-          <div className="hero-content">
+          <div className="hero-shell">
+            <div className="hero-content">
+              <motion.div initial="hidden" animate="show" variants={stagger}>
+                <motion.div className="hero-badge" variants={fadeUp}>
+                  <i />
+                  {t.hero.available}
+                </motion.div>
+                <motion.h1 variants={fadeUp}>{t.hero.brand}</motion.h1>
+                <motion.p className="hero-role" variants={fadeUp}>
+                  {t.hero.role}
+                </motion.p>
+                <motion.p className="hero-tagline" variants={fadeUp}>
+                  {t.hero.tagline}
+                </motion.p>
+                <motion.div className="cta-row" variants={fadeUp}>
+                  <a className="btn btn-primary" href="#work">
+                    {t.hero.ctaPrimary}
+                  </a>
+                  <a className="btn btn-ghost" href="#contact">
+                    {t.hero.ctaSecondary}
+                  </a>
+                </motion.div>
+              </motion.div>
+            </div>
             <motion.div
-              initial="hidden"
-              animate="show"
-              variants={stagger}
+              className="hero-visual"
+              aria-hidden="true"
+              initial={{ opacity: 0, scale: 0.92 }}
+              animate={{ opacity: 1, scale: 1 }}
+              transition={{ duration: 0.8, delay: 0.15 }}
             >
-              <motion.div className="hero-badge" variants={fadeUp}>
-                <i />
-                {t.hero.available}
-              </motion.div>
-              <motion.h1 variants={fadeUp}>{t.hero.brand}</motion.h1>
-              <motion.p className="hero-role" variants={fadeUp}>
-                {t.hero.role}
-              </motion.p>
-              <motion.p className="hero-tagline" variants={fadeUp}>
-                {t.hero.tagline}
-              </motion.p>
-              <motion.div className="cta-row" variants={fadeUp}>
-                <a className="btn btn-primary" href="#work">
-                  {t.hero.ctaPrimary}
-                </a>
-                <a className="btn btn-ghost" href="#contact">
-                  {t.hero.ctaSecondary}
-                </a>
-              </motion.div>
+              <div className="hero-orb" />
+              <div className="hero-float f1">
+                <strong>19x</strong>
+                <span>ROAS</span>
+              </div>
+              <div className="hero-float f2">
+                <strong>462K+</strong>
+                <span>{lang === 'ar' ? 'وصول' : 'Reach'}</span>
+              </div>
+              <div className="hero-float f3">
+                <strong>−30%</strong>
+                <span>CPL / CAC</span>
+              </div>
             </motion.div>
           </div>
         </section>
