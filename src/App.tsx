@@ -1,19 +1,5 @@
 import { useEffect, useState } from 'react'
-import { motion } from 'framer-motion'
 import { content, type Lang } from './data/content'
-
-const fadeUp = {
-  hidden: { opacity: 0, y: 28 },
-  show: {
-    opacity: 1,
-    y: 0,
-    transition: { duration: 0.55, ease: [0.22, 1, 0.36, 1] as const },
-  },
-}
-
-const stagger = {
-  show: { transition: { staggerChildren: 0.08 } },
-}
 
 function App() {
   const [lang, setLang] = useState<Lang>('en')
@@ -28,7 +14,7 @@ function App() {
   }, [lang, dir])
 
   useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 24)
+    const onScroll = () => setScrolled(window.scrollY > 16)
     onScroll()
     window.addEventListener('scroll', onScroll, { passive: true })
     return () => window.removeEventListener('scroll', onScroll)
@@ -37,23 +23,18 @@ function App() {
   const navItems = [
     { href: '#about', label: t.nav.about },
     { href: '#results', label: t.nav.results },
-    { href: '#work', label: t.nav.work },
     { href: '#experience', label: t.nav.experience },
+    { href: '#work', label: t.nav.work },
     { href: '#skills', label: t.nav.skills },
     { href: '#contact', label: t.nav.contact },
   ]
-
-  const switchLang = (next: Lang) => {
-    setLang(next)
-    setMenuOpen(false)
-  }
 
   return (
     <>
       <header className={`nav ${scrolled ? 'scrolled' : ''}`}>
         <div className="container nav-inner">
           <a className="logo" href="#top">
-            Maryam <span>Al-Eesa</span>
+            Mariam Aleesa
           </a>
           <nav className="nav-links" aria-label="Primary">
             {navItems.map((item) => (
@@ -67,14 +48,14 @@ function App() {
               <button
                 type="button"
                 className={lang === 'en' ? 'active' : ''}
-                onClick={() => switchLang('en')}
+                onClick={() => setLang('en')}
               >
                 EN
               </button>
               <button
                 type="button"
                 className={lang === 'ar' ? 'active' : ''}
-                onClick={() => switchLang('ar')}
+                onClick={() => setLang('ar')}
               >
                 ع
               </button>
@@ -101,123 +82,86 @@ function App() {
 
       <main id="top">
         <section className="hero">
-          <div className="hero-bg" aria-hidden="true" />
-          <div className="hero-shell">
-            <div className="hero-content">
-              <motion.div initial="hidden" animate="show" variants={stagger}>
-                <motion.div className="hero-badge" variants={fadeUp}>
-                  <i />
-                  {t.hero.available}
-                </motion.div>
-                <motion.h1 variants={fadeUp}>{t.hero.brand}</motion.h1>
-                <motion.p className="hero-role" variants={fadeUp}>
-                  {t.hero.role}
-                </motion.p>
-                <motion.p className="hero-tagline" variants={fadeUp}>
-                  {t.hero.tagline}
-                </motion.p>
-                <motion.div className="cta-row" variants={fadeUp}>
-                  <a className="btn btn-primary" href="#work">
-                    {t.hero.ctaPrimary}
-                  </a>
-                  <a className="btn btn-ghost" href="#contact">
-                    {t.hero.ctaSecondary}
-                  </a>
-                </motion.div>
-              </motion.div>
+          <div className="container hero-inner">
+            <p className="hero-kicker">{t.hero.available}</p>
+            <h1>{t.hero.brand}</h1>
+            <p className="hero-role">{t.hero.role}</p>
+            <p className="hero-tagline">{t.hero.tagline}</p>
+            <div className="cta-row">
+              <a className="btn btn-primary" href="#work">
+                {t.hero.ctaPrimary}
+              </a>
+              <a className="btn btn-outline" href="#contact">
+                {t.hero.ctaSecondary}
+              </a>
             </div>
-            <motion.div
-              className="hero-visual"
-              aria-hidden="true"
-              initial={{ opacity: 0, scale: 0.92 }}
-              animate={{ opacity: 1, scale: 1 }}
-              transition={{ duration: 0.8, delay: 0.15 }}
-            >
-              <div className="hero-orb" />
-              <div className="hero-float f1">
-                <strong>19x</strong>
-                <span>ROAS</span>
-              </div>
-              <div className="hero-float f2">
-                <strong>462K+</strong>
-                <span>{lang === 'ar' ? 'وصول' : 'Reach'}</span>
-              </div>
-              <div className="hero-float f3">
-                <strong>−30%</strong>
-                <span>CPL / CAC</span>
-              </div>
-            </motion.div>
           </div>
         </section>
 
         <section className="section" id="about">
           <div className="container about-grid">
-            <motion.div
-              className="about-panel"
-              initial={{ opacity: 0, scale: 0.97 }}
-              whileInView={{ opacity: 1, scale: 1 }}
-              viewport={{ once: true, amount: 0.3 }}
-              transition={{ duration: 0.6 }}
-            >
-              <div className="about-panel-caption">
-                Marketing & Advertising · Portfolio
-              </div>
-            </motion.div>
-            <motion.div
-              className="about-copy"
-              initial="hidden"
-              whileInView="show"
-              viewport={{ once: true, amount: 0.3 }}
-              variants={stagger}
-            >
-              <motion.div className="eyebrow" variants={fadeUp}>
-                {t.about.eyebrow}
-              </motion.div>
-              <motion.h2 className="section-title" variants={fadeUp}>
-                {t.about.title}
-              </motion.h2>
-              <motion.p variants={fadeUp}>{t.about.p1}</motion.p>
-              <motion.p variants={fadeUp}>{t.about.p2}</motion.p>
-              <motion.p variants={fadeUp}>{t.about.p3}</motion.p>
-            </motion.div>
+            <div>
+              <p className="eyebrow">{t.about.eyebrow}</p>
+              <h2 className="section-title">{t.about.title}</h2>
+            </div>
+            <div className="about-copy">
+              <p>{t.about.p1}</p>
+              <p>{t.about.p2}</p>
+              <p>{t.about.p3}</p>
+            </div>
           </div>
         </section>
 
-        <section className="stats" id="results">
+        <section className="section section-tight" id="results">
           <div className="container">
-            <motion.div
-              className="stats-grid"
-              initial="hidden"
-              whileInView="show"
-              viewport={{ once: true, amount: 0.3 }}
-              variants={stagger}
-            >
+            <div className="stats-grid">
               {t.stats.map((stat) => (
-                <motion.div className="stat" key={stat.label} variants={fadeUp}>
+                <div className="stat" key={stat.label}>
                   <strong>{stat.value}</strong>
                   <span>{stat.label}</span>
-                </motion.div>
+                </div>
               ))}
-            </motion.div>
+            </div>
+          </div>
+        </section>
+
+        <section className="section" id="experience">
+          <div className="container">
+            <p className="eyebrow">{t.experience.eyebrow}</p>
+            <h2 className="section-title">{t.experience.title}</h2>
+            <div className="timeline">
+              {t.experience.items.map((job) => (
+                <article className="exp-item" key={`${job.role}-${job.period}`}>
+                  <div className="exp-meta">
+                    <h3>{job.role}</h3>
+                    <span className="exp-period">{job.period}</span>
+                  </div>
+                  <p className="exp-company">
+                    {job.company} · {job.location}
+                  </p>
+                  <ul>
+                    {job.points.map((point) => (
+                      <li key={point}>{point}</li>
+                    ))}
+                  </ul>
+                </article>
+              ))}
+            </div>
           </div>
         </section>
 
         <section className="section" id="work">
           <div className="container">
-            <div className="eyebrow">{t.work.eyebrow}</div>
+            <p className="eyebrow">{t.work.eyebrow}</p>
             <h2 className="section-title">{t.work.title}</h2>
             <p className="section-lead">{t.work.subtitle}</p>
-            <motion.div
-              className="work-grid"
-              initial="hidden"
-              whileInView="show"
-              viewport={{ once: true, amount: 0.15 }}
-              variants={stagger}
-            >
+            <div className="work-list">
               {t.work.items.map((item) => (
-                <motion.article className="work-card" key={item.client} variants={fadeUp}>
-                  <h3>{item.client}</h3>
-                  <p className="work-role">{item.role}</p>
+                <article className="work-item" key={item.client}>
+                  <div className="work-head">
+                    <h3>{item.client}</h3>
+                    <p className="work-role">{item.role}</p>
+                  </div>
                   <p>{item.summary}</p>
                   <div className="tags">
                     {item.tags.map((tag) => (
@@ -233,39 +177,7 @@ function App() {
                       ))}
                     </div>
                   )}
-                </motion.article>
-              ))}
-            </motion.div>
-          </div>
-        </section>
-
-        <section className="section" id="experience">
-          <div className="container">
-            <div className="eyebrow">{t.experience.eyebrow}</div>
-            <h2 className="section-title">{t.experience.title}</h2>
-            <div className="timeline">
-              {t.experience.items.map((job) => (
-                <motion.article
-                  className="exp-item"
-                  key={`${job.role}-${job.period}`}
-                  initial={{ opacity: 0, x: lang === 'ar' ? 20 : -20 }}
-                  whileInView={{ opacity: 1, x: 0 }}
-                  viewport={{ once: true, amount: 0.2 }}
-                  transition={{ duration: 0.45 }}
-                >
-                  <div className="exp-meta">
-                    <h3>{job.role}</h3>
-                    <span className="exp-period">{job.period}</span>
-                  </div>
-                  <p className="exp-company">
-                    {job.company} · {job.location}
-                  </p>
-                  <ul>
-                    {job.points.map((point) => (
-                      <li key={point}>{point}</li>
-                    ))}
-                  </ul>
-                </motion.article>
+                </article>
               ))}
             </div>
           </div>
@@ -273,32 +185,26 @@ function App() {
 
         <section className="section" id="skills">
           <div className="container">
-            <div className="eyebrow">{t.skills.eyebrow}</div>
+            <p className="eyebrow">{t.skills.eyebrow}</p>
             <h2 className="section-title">{t.skills.title}</h2>
-            <motion.div
-              className="skills-grid"
-              initial="hidden"
-              whileInView="show"
-              viewport={{ once: true, amount: 0.2 }}
-              variants={stagger}
-            >
+            <div className="skills-grid">
               {t.skills.groups.map((group) => (
-                <motion.div className="skill-group" key={group.title} variants={fadeUp}>
+                <div className="skill-group" key={group.title}>
                   <h3>{group.title}</h3>
                   <ul>
                     {group.items.map((skill) => (
                       <li key={skill}>{skill}</li>
                     ))}
                   </ul>
-                </motion.div>
+                </div>
               ))}
-            </motion.div>
+            </div>
           </div>
         </section>
 
         <section className="section" id="education">
           <div className="container">
-            <div className="eyebrow">{t.education.eyebrow}</div>
+            <p className="eyebrow">{t.education.eyebrow}</p>
             <h2 className="section-title">{t.education.title}</h2>
             <div className="edu-grid">
               <div className="edu-card">
@@ -338,14 +244,8 @@ function App() {
 
         <section className="section contact" id="contact">
           <div className="container">
-            <motion.div
-              className="contact-panel"
-              initial={{ opacity: 0, y: 30 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, amount: 0.3 }}
-              transition={{ duration: 0.55 }}
-            >
-              <div className="eyebrow">{t.contact.eyebrow}</div>
+            <div className="contact-panel">
+              <p className="eyebrow">{t.contact.eyebrow}</p>
               <h2>{t.contact.title}</h2>
               <p>{t.contact.subtitle}</p>
               <div className="contact-links">
@@ -366,12 +266,12 @@ function App() {
                   <strong>{t.contact.canva}</strong>
                 </a>
               </div>
-              <div className="contact-ctas">
+              <div className="cta-row">
                 <a className="btn btn-primary" href={`mailto:${t.contact.email}`}>
                   {t.hero.ctaSecondary}
                 </a>
                 <a
-                  className="btn btn-ghost"
+                  className="btn btn-outline"
                   href={t.contact.planUrl}
                   target="_blank"
                   rel="noreferrer"
@@ -379,7 +279,7 @@ function App() {
                   {t.contact.plan}
                 </a>
               </div>
-            </motion.div>
+            </div>
           </div>
         </section>
       </main>
