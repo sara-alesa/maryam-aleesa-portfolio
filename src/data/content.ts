@@ -88,7 +88,9 @@ export const content = {
           period: '09/2026 – Present',
           points: [
             'Train and mentor media buyers and design trainees; coordinate with content and tech teams for high-converting creative delivery.',
-            'Track campaign and creative KPIs and present performance reports to senior leadership to guide spend and maximize ROI.',
+            'Market & Competitor Research: Conducted ongoing market and competitor research, building and maintaining a structured competitor ad archive to identify winning creative angles, messaging patterns, and emerging market trends.',
+            'Strategic & Organic Growth Planning: Developed quarterly marketing plans and monthly organic growth roadmaps aligning content calendars, SEO initiatives, and multi-channel campaigns with overarching business targets.',
+            'Performance & Data Analysis: Performed deep-dive data analysis across campaign, audience, and creative KPIs to uncover growth opportunities and guide leadership decisions on budget allocation and ROI maximization.',
             'Lead client acquisition, commercial proposals, and pitch decks across consulting, digital production, and legal-tech brands.',
           ],
         },
@@ -156,17 +158,19 @@ export const content = {
       title: 'What I work with',
       groups: [
         {
-          title: 'Creative strategy',
+          title: 'Creative Strategy & Copy',
           items: [
             'Direct-response concepts',
             'Hooks & angles',
             'Production briefs',
             'Content calendars',
-            'Competitor research',
+            'Competitor Ad Archiving',
+            'Monthly Organic Growth Plans',
+            'Quarterly Marketing Roadmaps',
           ],
         },
         {
-          title: 'Paid social & analytics',
+          title: 'Paid Social & Analytics',
           items: [
             'Meta Ads',
             'TikTok Ads',
@@ -174,6 +178,8 @@ export const content = {
             'Google Ads',
             'LinkedIn / X Ads',
             'ROAS & CAC',
+            'Market Research',
+            'Data Analysis & Reporting',
             'Google Analytics',
             'Semrush',
           ],
@@ -337,7 +343,9 @@ export const content = {
           period: '09/2026 – حتى الآن',
           points: [
             'تدريب وتوجيه أخصائيي الشراء الإعلاني ومتدربي التصميم، والتنسيق مع فرق المحتوى والتقنية لتسليم إبداعي عالي التحويل.',
-            'تتبع مؤشرات الحملات والإبداع وتقديم تقارير الأداء للإدارة العليا لتوجيه الميزانيات وتعظيم العائد.',
+            'بحث السوق والمنافسين: إجراء بحث مستمر وبناء أرشيف منظم لإعلانات المنافسين لتحديد الزوايا الإبداعية الرابحة وأنماط الرسائل واتجاهات السوق.',
+            'التخطيط الاستراتيجي والنمو العضوي: تطوير خطط تسويق ربع سنوية وخرائط نمو عضوي شهرية تربط تقويم المحتوى ومبادرات SEO والحملات متعددة القنوات بأهداف العمل.',
+            'تحليل الأداء والبيانات: تحليل عميق لمؤشرات الحملات والجمهور والإبداع لاكتشاف فرص النمو وتوجيه قرارات الميزانية وتعظيم العائد.',
             'قيادة استقطاب العملاء والعروض التجارية والشراكات عبر الاستشارات والإنتاج الرقمي والتقنية القانونية.',
           ],
         },
@@ -405,17 +413,19 @@ export const content = {
       title: 'أدواتي ومجالات عملي',
       groups: [
         {
-          title: 'الاستراتيجية الإبداعية',
+          title: 'Creative Strategy & Copy',
           items: [
             'مفاهيم تحويل مباشر',
             'زوايا وهوكس',
             'بريفات إنتاج',
             'تقويم محتوى',
-            'بحث منافسين',
+            'Competitor Ad Archiving',
+            'Monthly Organic Growth Plans',
+            'Quarterly Marketing Roadmaps',
           ],
         },
         {
-          title: 'الإعلانات والتحليلات',
+          title: 'Paid Social & Analytics',
           items: [
             'Meta Ads',
             'TikTok Ads',
@@ -423,6 +433,8 @@ export const content = {
             'Google Ads',
             'LinkedIn / X',
             'ROAS و CAC',
+            'Market Research',
+            'Data Analysis & Reporting',
             'Google Analytics',
             'Semrush',
           ],
