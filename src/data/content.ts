@@ -29,7 +29,7 @@ export const content = {
     stats: [
       { value: '19x', label: 'Peak ROAS' },
       { value: '5.5+', label: 'Years experience' },
-      { value: '462K+', label: 'Organic reach / post' },
+      { value: '462K+', label: 'Organic reach per post' },
       { value: '30%+', label: 'CAC reduction' },
     ],
     work: {
@@ -38,7 +38,7 @@ export const content = {
       subtitle: 'Tourism, retail, and digital product brands.',
       items: [
         {
-          client: 'Barbarossa Tourism',
+          client: 'Parparosa Tourism',
           role: 'Digital Marketing Specialist',
           summary:
             'Meta, TikTok, and Snapchat campaigns for Turkish and GCC markets, with visual and seasonal content plans that drove +45% lead growth and cut acquisition cost by 25%.',
@@ -46,6 +46,16 @@ export const content = {
           links: [
             { label: 'Instagram', href: 'https://www.instagram.com/parparosa_tourism' },
             { label: 'TikTok', href: 'https://www.tiktok.com/@parparosa_tourism' },
+          ],
+        },
+        {
+          client: 'Emirates Manpower & Recruitment',
+          role: 'Performance & Lead Gen Specialist',
+          summary:
+            'Comprehensive digital campaigns and lead generation across Meta, LinkedIn, and Google Ads for UAE manpower supply and corporate recruitment services, securing B2B client contracts and candidate placements.',
+          tags: ['Meta Ads', 'LinkedIn', 'Google Ads', 'B2B Lead Gen'],
+          links: [
+            { label: 'Case study', href: '/files/uae-manpower-case-study.pdf' },
           ],
         },
         {
@@ -97,7 +107,7 @@ export const content = {
         {
           company: 'Bisher & Partners | Horizon Studio | Hoquqi',
           location: 'Saudi Arabia (Remote)',
-          role: 'Performance Marketing & Strategic Content Specialist',
+          role: 'Senior Performance Marketing & Strategic Content Specialist',
           period: '03/2026 – 09/2026',
           points: [
             'Performance campaigns across Meta, TikTok, Google, LinkedIn, and X — 462,000+ targeted reach, up to 19x ROAS, CPL at 27.52 SAR.',
@@ -116,7 +126,7 @@ export const content = {
           ],
         },
         {
-          company: 'Barbarossa Tourism',
+          company: 'Parparosa Tourism',
           location: 'Istanbul, Turkey',
           role: 'Digital Marketing Specialist',
           period: '12/2024 – 09/2025',
@@ -218,10 +228,10 @@ export const content = {
           note: 'Thesis: decision-support model for selecting digital marketing strategies.',
         },
         {
-          title: 'B.Sc. Industrial Engineering',
+          title: "Bachelor's & Master's Degree in Industrial Engineering",
           place: 'Harran Üniversitesi, Türkiye',
           period: '2020 – 2024',
-          note: 'Published: “Use of Artificial Intelligence in Digital Marketing”, ARCENG Journal (June 2026).',
+          note: "Integrated Bachelor's & Master's Degree — Master's studies were combined and pursued along with the Bachelor's degree period. Published: “Use of Artificial Intelligence in Digital Marketing”, ARCENG Journal (June 2026).",
         },
       ],
       certs: [
@@ -284,7 +294,7 @@ export const content = {
     stats: [
       { value: '19x', label: 'أعلى ROAS' },
       { value: '5.5+', label: 'سنوات خبرة' },
-      { value: '462K+', label: 'وصول عضوي / بوست' },
+      { value: '462K+', label: 'وصول عضوي لكل منشور' },
       { value: '30%+', label: 'خفض CAC' },
     ],
     work: {
@@ -293,7 +303,7 @@ export const content = {
       subtitle: 'سياحة، تجزئة، ومنتجات رقمية.',
       items: [
         {
-          client: 'Barbarossa Tourism',
+          client: 'Parparosa Tourism',
           role: 'أخصائية تسويق رقمي',
           summary:
             'حملات ميتا وتيك توك وسناب لأسواق تركيا والخليج، مع خطط محتوى مرئي وموسمي رفعت العملاء المحتملين +45% وخفضت تكلفة الاستحواذ 25%.',
@@ -301,6 +311,16 @@ export const content = {
           links: [
             { label: 'إنستغرام', href: 'https://www.instagram.com/parparosa_tourism' },
             { label: 'تيك توك', href: 'https://www.tiktok.com/@parparosa_tourism' },
+          ],
+        },
+        {
+          client: 'Emirates Manpower & Recruitment',
+          role: 'أخصائية أداء واستقطاب عملاء',
+          summary:
+            'حملات رقمية متكاملة واستقطاب عملاء عبر ميتا ولينكدإن وجوجل لخدمات توريد القوى العاملة والتوظيف المؤسسي في الإمارات، مع تأمين عقود عملاء B2B وتعيين مرشحين.',
+          tags: ['Meta Ads', 'LinkedIn', 'Google Ads', 'B2B Lead Gen'],
+          links: [
+            { label: 'دراسة حالة', href: '/files/uae-manpower-case-study.pdf' },
           ],
         },
         {
@@ -352,7 +372,7 @@ export const content = {
         {
           company: 'Bisher & Partners | Horizon Studio | Hoquqi',
           location: 'السعودية (عن بُعد)',
-          role: 'أخصائية تسويق أداء ومحتوى استراتيجي',
+          role: 'أخصائية أولى لتسويق الأداء والمحتوى الاستراتيجي',
           period: '03/2026 – 09/2026',
           points: [
             'حملات أداء عبر Meta وTikTok وGoogle وLinkedIn وX — وصول مستهدف +462 ألف، ROAS حتى 19x، وCPL عند 27.52 ريال.',
@@ -371,7 +391,7 @@ export const content = {
           ],
         },
         {
-          company: 'Barbarossa Tourism',
+          company: 'Parparosa Tourism',
           location: 'إسطنبول، تركيا',
           role: 'أخصائية تسويق رقمي',
           period: '12/2024 – 09/2025',
@@ -473,10 +493,10 @@ export const content = {
           note: 'أطروحة: نموذج دعم قرار لاختيار استراتيجيات التسويق الرقمي.',
         },
         {
-          title: 'بكالوريوس هندسة صناعية',
+          title: 'بكالوريوس وماجستير هندسة صناعية',
           place: 'جامعة حران، تركيا',
           period: '2020 – 2024',
-          note: 'منشور: «Use of Artificial Intelligence in Digital Marketing»، مجلة ARCENG (يونيو 2026).',
+          note: 'بكالوريوس وماجستير مدمجان — دُمجت دراسات الماجستير وتابعت بالتوازي مع فترة البكالوريوس. منشور: «Use of Artificial Intelligence in Digital Marketing»، مجلة ARCENG (يونيو 2026).',
         },
       ],
       certs: [
